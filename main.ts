@@ -1,3 +1,5 @@
+// The Houseplant's Long Memory — entry writer (Node 22 stdlib).
+// Writes Fern's one-line note to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
